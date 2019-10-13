@@ -184,14 +184,13 @@ Takes no argument
 Delay the script execution during 0.25 seconds
 
 ## Meta.WaitTime
-Delay the script execution for the time specified by first argument (as seconds, so floating point).
+Named "Wait" on blocksworld. Delay the script execution for the time specified by first argument (as seconds, so floating point).
 
 ## Meta.RandomWaitTime
 Delay the script execution for a random amount of time between 0s and first argument (as seconds, so floating point).
 
 ## Meta.StopScriptsModelForTime
-Mostly known as "Sleep". Default first argument is 1.
-First argument is sleep time.
+Named "Sleep" on blocksworld. First argument is sleep time and defaults to 1 second.
 
 ## Meta.StopScriptsBlock
 Also known as "Shut Off" (only for the block)
