@@ -1,6 +1,6 @@
 ## GAF
 
-``̀`js
+```js
 {
 	"predicate": "", // Document on Predicate
 	"args": []
@@ -9,7 +9,7 @@
 
 ## Tile
 
-``̀`js
+```js
 {
 	"gaf": {
 		GAF, see Above
