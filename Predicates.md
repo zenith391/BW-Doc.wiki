@@ -43,3 +43,30 @@ Script action
 
 ## Position.Position
 The position of the block
+
+## Position.IsWithin
+Undocumented
+
+## Block.CustomTag
+Undocumented
+
+## Variables.GlobalBooleanVariableEquals
+Undocumented
+
+## Variables.GlobalIntegerVariableEquals
+Undocumented
+
+## Variables.RandomizeGlobalIntegerVariable
+Undocumented
+
+## Variables.IncrementIntegerVariable
+Undocumented
+
+## Block.InCameraFrustum
+Undocumented
+
+## GaugeUI.Fraction
+Undocumented
+
+## GaugeUI.Increment
+Undocumented
