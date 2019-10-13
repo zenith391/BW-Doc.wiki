@@ -3,6 +3,9 @@
 Predicates are actions that shape a Blocksworld [World](https://github.com/zenith391/BWTools/wiki/World-Storage).
 And this is the list of known predicates.
 
+## Block.Create
+Undocumented
+
 ## Block.MoveTo
 Undocumented
 
@@ -69,4 +72,79 @@ Undocumented
 Undocumented
 
 ## GaugeUI.Increment
+Undocumented
+
+## ObjectCounterUI.Decrement
+Undocumented
+
+## ObjectCounterUI.Equals
+Undocumented
+
+## ObjectCounterUI.EqualsMax
+Undocumented
+
+## GaugeUI.EqualsMax
+Undocumented
+
+## TimerUI.EqualsMax
+Undocumented
+
+## CounterUI.EqualsMin
+Undocumented
+
+## CounterUI.EqualsMax
+Undocumented
+
+## ObjectCounterUI.ValueCondition
+Undocumented
+
+## CounterUI.Equals
+Undocumented
+
+## CounterUI.Increment
+Undocumented
+
+## CounterUI.AnimateScore
+Undocumented
+
+## CounterUI.ScoreMultiplier
+Undocumented
+
+## CounterUI.GlobalScoreMultiplier
+Undocumented
+
+## CounterUI.Randomize
+Undocumented
+
+## CounterUI.ValueCondition
+Undocumented
+
+## GaugeUI.ValueCondition
+Undocumented
+
+## TimerUI.Start
+Undocumented
+
+## TimerUI.Pause
+Undocumented
+
+## TimerUI.PauseUI
+Undocumented
+
+## TimerUI.Wait
+Undocumented
+
+## TimerUI.ValueCondition
+Undocumented
+
+## TimerUI.Equals
+Undocumented
+
+## TimerUI.Increment
+Undocumented
+
+## Meta.Negate
+Undocumented
+
+## Meta.NegateModifier
 Undocumented
