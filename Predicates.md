@@ -184,10 +184,10 @@ Takes no argument
 Delay the script execution during 0.25 seconds
 
 ## Meta.WaitTime
-Delay the script execution for the time specified by first argument.
+Delay the script execution for the time specified by first argument (as seconds, so floating point).
 
 ## Meta.RandomWaitTime
-Undocumented
+Delay the script execution for a random amount of time between 0s and first argument (as seconds, so floating point).
 
 ## Meta.StopScriptsModelForTime
 Mostly known as "Sleep". Default first argument is 1.
