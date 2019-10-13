@@ -1,7 +1,7 @@
 # Predicates
 
 Predicates are actions that shape a Blocksworld [World](https://github.com/zenith391/BWTools/wiki/World-Storage).
-And this is the list of known predicates.
+And this is the list of known predicates. They are numerous and count for a lot. Thus this page is very big.
 
 ## Block.Create
 Undocumented
@@ -147,4 +147,70 @@ Undocumented
 Undocumented
 
 ## Meta.NegateModifier
+Undocumented
+
+## Model.Create
+Undocumented
+
+## Button
+Undocumented
+
+## Control
+Undocumented
+
+## Radar
+Undocumented
+
+## Key
+Undocumented
+
+## Hand
+Undocumented
+
+## TileOverlay
+Undocumented
+
+## Meta.Then
+Undocumented
+
+## Meta.Wait
+Undocumented
+
+## Meta.WaitTime
+Undocumented
+
+## Meta.RandomWaitTime
+Undocumented
+
+## Meta.StopScriptsModelForTime
+Undocumented
+
+## Meta.StopScriptsModel
+Undocumented
+
+## Meta.StopScriptsBlock
+Undocumented
+
+## Meta.Stop
+Undocumented
+
+## Meta.LockInput
+Undocumented
+
+## Meta.HideTileRow
+Undocumented
+
+## Meta.HideNextTile
+Undocumented
+
+## Meta.TileRowHint
+Undocumented
+
+## Meta.TestSensor
+Undocumented
+
+## Meta.TestAction
+Undocumented
+
+## Meta.TestObjective
 Undocumented
