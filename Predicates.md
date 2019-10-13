@@ -36,7 +36,10 @@ Undocumented
 Errored Predicate, ignored by the block.
 
 ## Meta.GameOver
-Script action
+Script Label is `Finish` and arguments are `Message, Duration[, SFX]`
+
+Message can be any string value and `Duration` defaults to 0,
+`SFX` is currently unused, would have been used to set a specific sound for the game over.
 
 ## Meta.GameWin
 Script action
@@ -214,3 +217,8 @@ Undocumented
 
 ## Meta.TestObjective
 Undocumented
+
+## Motor.Step
+Motor Step Left/Right. The only argument is a number.
+If the number is positive, then it will step by this degrees to the right.
+If the number is negative, it will step by it to the left.
