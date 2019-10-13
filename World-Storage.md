@@ -3,7 +3,7 @@
 ```js
 {
 	"predicate": "", // Document on Predicate
-	"args": []
+	"args": [] // The arguments to the predicate
 }
 ```
 
