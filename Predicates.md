@@ -23,7 +23,7 @@ It might also have a third optional argument named `Submesh index`, we currently
 ## Block.PaintTo
 Take one argument, named `Paint name`, it is a name and not an identifier.
 It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
-It might have a second optional argument, like Block.TextureTo, named `Submesh index`, currently its use is unknown.
+It might have a second optional argument, like `Block.TextureTo`, named `Submesh index`, currently its use is unknown.
 
 ## Block.Group
 Undocumented
@@ -44,7 +44,7 @@ Message can be any string value and `Duration` defaults to 0,
 `SFX` is currently unused, would have been used to set a specific sound for the game over.
 
 ## Meta.GameWin
-Script action
+Takes same arguments and have same use as `Meta.GameOver`
 
 ## Meta.GameLose
 Script action
