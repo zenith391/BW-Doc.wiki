@@ -40,17 +40,17 @@
       {
         "gaf": {
           "predicate": "Block.Create",
-          "args": []
+          "args": ["Cube"]
       },
       {
         "gaf": {
           "predicate": "Block.Create",
-          "args": []
+          "args": ["Cylinder"]
       },
       {
         "gaf": {
           "predicate": "Block.Create",
-          "args": []
+          "args": ["Cube"]
       }
     ]
   ]
