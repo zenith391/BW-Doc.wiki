@@ -16,3 +16,30 @@ Undocumented
 Seems to take arguments respectively from 0 to 2: Texture name, Normal and Submesh index.
 
 Texture name is a string, Normal a Vector3, and Submesh index an integer.
+
+## Block.PaintTo
+Undocumented
+
+## Block.Group
+Undocumented
+
+## Block.SetFog
+Undocumented
+
+## Block.PaintSkyTo
+Undocumented
+
+## Error
+Errored Predicate, ignored by the block.
+
+## Meta.GameOver
+Script action
+
+## Meta.GameWin
+Script action
+
+## Meta.GameLose
+Script action
+
+## Position.Position
+The position of the block
