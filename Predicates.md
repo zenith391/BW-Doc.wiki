@@ -181,10 +181,10 @@ The Does script that cannot be removed in Blocksworld.
 Takes no argument
 
 ## Meta.Wait
-Undocumented
+Delay the script execution during 0.25 seconds
 
 ## Meta.WaitTime
-Undocumented
+Delay the script execution for the time specified by first argument.
 
 ## Meta.RandomWaitTime
 Undocumented
