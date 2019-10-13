@@ -4,7 +4,7 @@ Predicates are actions that shape a Blocksworld [World](https://github.com/zenit
 And this is the list of known predicates. They are numerous and count for a lot. Thus this page is very big.
 
 ## Block.Create
-Undocumented
+This takes as first and only argument a block type (which includes Cube, Cylinder, ...)
 
 ## Block.MoveTo
 Undocumented
@@ -16,14 +16,14 @@ Undocumented
 Undocumented
 
 ## Block.TextureTo
-Seems to take arguments respectively from 0 to 2: Texture name, Normal and Submesh index.
-
-Texture name is a string, Normal a Vector3, and Submesh index an integer.
+Takes in argument `Texture name` and `Normal`.
+Normal is Vector3 which might contain normal data. Usually set to [0,0,0].
+It might also have a third optional argument named `Submesh index`, we currently don't know its use.
 
 ## Block.PaintTo
 Take one argument, named `Paint name`, it is a name and not an identifier.
 It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
-It might have a second optional argument named `Submesh index`, currently its use is unknown.
+It might have a second optional argument, like Block.TextureTo, named `Submesh index`, currently its use is unknown.
 
 ## Block.Group
 Undocumented
