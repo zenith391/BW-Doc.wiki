@@ -16,3 +16,43 @@
 	}
 }
 ```
+
+## Tile Row
+```js
+[
+	// Just contains Tiles, see above
+]
+```
+
+## World
+```js
+{
+	"tile-rows": [] // see above
+}
+```
+`tile-rows` may also be named `r`.
+
+## Example World
+```js
+{
+  "tile-rows": [
+    [
+      {
+        "gaf": {
+          "predicate": "Block.Create",
+          "args": []
+      },
+      {
+        "gaf": {
+          "predicate": "Block.Create",
+          "args": []
+      },
+      {
+        "gaf": {
+          "predicate": "Block.Create",
+          "args": []
+      }
+    ]
+  ]
+}
+```
