@@ -21,7 +21,9 @@ Seems to take arguments respectively from 0 to 2: Texture name, Normal and Subme
 Texture name is a string, Normal a Vector3, and Submesh index an integer.
 
 ## Block.PaintTo
-Undocumented
+Take one argument, named `Paint name`, it is a name and not an identifier.
+It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
+It might have a second optional argument named `Submesh index`, currently its use is unknown.
 
 ## Block.Group
 Undocumented
