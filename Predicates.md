@@ -193,11 +193,11 @@ Undocumented
 Mostly known as "Sleep". Default first argument is 1.
 First argument is sleep time.
 
-## Meta.StopScriptsModel
-Mostly known as "Shut Off"
-
 ## Meta.StopScriptsBlock
-Also known as "Shut Off"
+Also known as "Shut Off" (only for the block)
+
+## Meta.StopScriptsModel
+Mostly known as "Shut Off" (for all the model)
 
 ## Meta.Stop
 Undocumented
