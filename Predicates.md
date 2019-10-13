@@ -7,13 +7,13 @@ And this is the list of known predicates. They are numerous and count for a lot.
 This takes as first and only argument a block type (which includes Cube, Cylinder, ...)
 
 ## Block.MoveTo
-Undocumented
+Unacessible from user. Probably used to init transforms.
 
 ## Block.RotateTo
-Undocumented
+Unacessible from user. Probably used to init transforms.
 
 ## Block.ScaleTo
-Undocumented
+Unacessible from user. Probably used to init transforms.
 
 ## Block.TextureTo
 Takes in argument `Texture name` and `Normal`.
@@ -47,13 +47,13 @@ Message can be any string value and `Duration` defaults to 0,
 Takes same arguments and have same use as `Meta.GameOver`
 
 ## Meta.GameLose
-Script action
+Takes same arguments and have same use as `Meta.GameOver`
 
 ## Position.Position
-The position of the block
+Sets the tag of the block to first argument.
 
 ## Position.IsWithin
-Undocumented
+Is within tag (first argument)
 
 ## Block.CustomTag
 Undocumented
@@ -176,7 +176,8 @@ Undocumented
 Undocumented
 
 ## Meta.Then
-Undocumented
+The Does script that cannot be removed in Blocksworld.
+Takes no argument
 
 ## Meta.Wait
 Undocumented
@@ -188,13 +189,14 @@ Undocumented
 Undocumented
 
 ## Meta.StopScriptsModelForTime
-Undocumented
+Mostly known as "Sleep". Default first argument is 1.
+First argument is sleep time.
 
 ## Meta.StopScriptsModel
-Undocumented
+Mostly known as "Shut Off"
 
 ## Meta.StopScriptsBlock
-Undocumented
+Also known as "Shut Off"
 
 ## Meta.Stop
 Undocumented
