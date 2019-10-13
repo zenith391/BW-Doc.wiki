@@ -33,6 +33,7 @@ Undocumented
 
 ## Block.PaintSkyTo
 Undocumented
+*Suggestion*: PaintSkyTo might be referring to the Master Block's function in which if you drop colors, it'd change the sky
 
 ## Error
 Errored Predicate, ignored by the block.
