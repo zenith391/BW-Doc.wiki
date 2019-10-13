@@ -5,7 +5,7 @@ Each world is in JSON as the following:
 
 Profile Image URLs are usually found at URL `https://blocksworld-production.s3.amazonaws.com/profiles/<USERID>/approved.png`
 The response are in the following JSON format:
-```json
+```js
 {
 	"app_version": "1.47.0", // The Blocksworld version as in BWEnvConfig.BLOCKSWORLD_VERSION
 	"author_id": 1234, // the user ID of the author
