@@ -3,37 +3,41 @@
 Predicates are actions that shape a Blocksworld [World](https://github.com/zenith391/BWTools/wiki/World-Storage).
 And this is the list of known predicates. They are numerous and count for a lot. Thus this page is very big.
 
-## Block.Create
+## Block Predicates
+### Block.Create
 This takes as first and only argument a block type (which includes Cube, Cylinder, ...)
 
-## Block.MoveTo
+### Block.MoveTo
 Unacessible from user. Probably used to init transforms.
 
-## Block.RotateTo
+### Block.RotateTo
 Unacessible from user. Probably used to init transforms.
 
-## Block.ScaleTo
+### Block.ScaleTo
 Unacessible from user. Probably used to init transforms.
 
-## Block.TextureTo
+### Block.TextureTo
 Takes in argument `Texture name` and `Normal`.
 Normal is Vector3 which might contain normal data. Usually set to [0,0,0].
 It might also have a third optional argument named `Submesh index`, we currently don't know its use.
 
-## Block.PaintTo
+### Block.PaintTo
 Take one argument, named `Paint name`, it is a name and not an identifier.
 It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
 It might have a second optional argument, like `Block.TextureTo`, named `Submesh index`, currently its use is unknown.
 
-## Block.Group
+### Block.Group
 Undocumented
 
-## Block.SetFog
+### Block.SetFog
 Undocumented
 
-## Block.PaintSkyTo
+### Block.PaintSkyTo
 Undocumented  
 *Suggestion*: PaintSkyTo might be referring to the Master Block's function in which if you drop colors, it'd change the sky
+
+### Block.IsPickup
+Condition, is block picked up
 
 ## Error
 Errored Predicate, ignored by the block.
