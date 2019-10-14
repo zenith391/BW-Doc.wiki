@@ -39,29 +39,98 @@ Undocumented
 ### Block.IsPickup
 Condition, is block picked up
 
-## Error
+### Block.CustomTag
+Undocumented
+
+## Miscelanous Predicates
+
+### Error
 Errored Predicate, ignored by the block.
 
-## Meta.GameOver
+### Button
+Undocumented
+
+### Control
+Undocumented
+
+### Radar
+Undocumented
+
+### Key
+Undocumented
+
+### Hand
+Undocumented
+
+### TileOverlay
+Undocumented
+
+## Meta Predicates
+
+### Meta.GameOver
 Script Label is `Finish` and arguments are `Message, Duration[, SFX]`
 
 Message can be any string value and `Duration` defaults to 0,
 `SFX` is currently unused, would have been used to set a specific sound for the game over.
 
-## Meta.GameWin
+### Meta.GameWin
 Takes same arguments and have same use as `Meta.GameOver`
 
-## Meta.GameLose
+### Meta.GameLose
 Takes same arguments and have same use as `Meta.GameOver`
 
-## Position.Position
+### Meta.Then
+The Does script that cannot be removed in Blocksworld.
+Takes no argument
+
+### Meta.Wait
+Delay the script execution during 0.25 seconds
+
+### Meta.WaitTime
+Named "Wait" on blocksworld. Delay the script execution for the time specified by first argument (as seconds, so floating point).
+
+### Meta.RandomWaitTime
+Delay the script execution for a random amount of time between 0s and first argument (as seconds, so floating point).
+
+### Meta.StopScriptsModelForTime
+Named "Sleep" on blocksworld. First argument is sleep time and defaults to 1 second.
+
+### Meta.StopScriptsBlock
+Also known as "Shut Off" (only for the block)
+
+### Meta.StopScriptsModel
+Mostly known as "Shut Off" (for all the model)
+
+### Meta.Stop
+Undocumented
+
+### Meta.LockInput
+Undocumented
+
+### Meta.HideTileRow
+Undocumented
+
+### Meta.HideNextTile
+Undocumented
+
+### Meta.TileRowHint
+Undocumented
+
+### Meta.TestSensor
+Undocumented
+
+### Meta.TestAction
+Undocumented
+
+### Meta.TestObjective
+Undocumented
+
+## Position (Tag) Predicates
+### Position.Position
 Sets the tag of the block to first argument.
 
-## Position.IsWithin
+### Position.IsWithin
 Is within tag (first argument)
-
-## Block.CustomTag
-Undocumented
 
 ## Variables.GlobalBooleanVariableEquals
 Undocumented
@@ -160,70 +229,6 @@ Undocumented
 Undocumented
 
 ## Model.Create
-Undocumented
-
-## Button
-Undocumented
-
-## Control
-Undocumented
-
-## Radar
-Undocumented
-
-## Key
-Undocumented
-
-## Hand
-Undocumented
-
-## TileOverlay
-Undocumented
-
-## Meta.Then
-The Does script that cannot be removed in Blocksworld.
-Takes no argument
-
-## Meta.Wait
-Delay the script execution during 0.25 seconds
-
-## Meta.WaitTime
-Named "Wait" on blocksworld. Delay the script execution for the time specified by first argument (as seconds, so floating point).
-
-## Meta.RandomWaitTime
-Delay the script execution for a random amount of time between 0s and first argument (as seconds, so floating point).
-
-## Meta.StopScriptsModelForTime
-Named "Sleep" on blocksworld. First argument is sleep time and defaults to 1 second.
-
-## Meta.StopScriptsBlock
-Also known as "Shut Off" (only for the block)
-
-## Meta.StopScriptsModel
-Mostly known as "Shut Off" (for all the model)
-
-## Meta.Stop
-Undocumented
-
-## Meta.LockInput
-Undocumented
-
-## Meta.HideTileRow
-Undocumented
-
-## Meta.HideNextTile
-Undocumented
-
-## Meta.TileRowHint
-Undocumented
-
-## Meta.TestSensor
-Undocumented
-
-## Meta.TestAction
-Undocumented
-
-## Meta.TestObjective
 Undocumented
 
 ## Motor.Step
