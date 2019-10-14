@@ -51,22 +51,25 @@ Undocumented
 Errored Predicate, ignored by the block.
 
 ### Button
-Undocumented
+Ignored by the block.
 
 ### Control
-Undocumented
+Ignored by the block.
 
 ### Radar
-Undocumented
+Ignored by the block.
 
 ### Key
-Undocumented
+Ignored by the block.
 
 ### Hand
-Undocumented
+Ignored by the block.
 
 ### TileOverlay
-Undocumented
+Ignored by the block.
+
+### UI
+Ignored by the block.
 
 ## Meta Predicates
 
