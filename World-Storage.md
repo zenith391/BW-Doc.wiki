@@ -7,6 +7,17 @@
 }
 ```
 
+or
+
+```js
+{
+	[
+		"", // predicate
+		"..." // insert all arguments here
+	]
+}
+```
+
 ## Tile
 
 ```js
