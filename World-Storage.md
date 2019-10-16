@@ -11,6 +11,7 @@
 
 ```js
 {
+	"type": "tile",
 	"gaf": {
 		GAF, see Above
 	}
