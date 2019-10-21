@@ -35,7 +35,7 @@ block's color, and to set a new one.
 Undocumented
 
 ### Block.SetFog
-Undocumented
+Only information known about it is that it takes 2 integers and one `Paint name`
 
 ### Block.PaintSkyTo
 Undocumented  
