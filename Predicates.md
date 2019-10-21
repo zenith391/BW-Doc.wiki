@@ -2,6 +2,7 @@
 
 Predicates are actions that shape a Blocksworld [World](https://github.com/zenith391/BWTools/wiki/World-Storage).
 And this is the list of known predicates. They are numerous and count for a lot. Thus this page is very big.
+Each block starts with a `Meta.Stop` predicate for unknown reason.
 
 ## Block Predicates
 ### Block.Create
