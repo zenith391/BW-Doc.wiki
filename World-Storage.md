@@ -73,6 +73,7 @@ Each `tile-rows` represents a full block.
 }
 ```
 
+**Information**: The first row is ALWAYS the sky. The second is usually the water of the world.
 ## World Encryption
 The problem is that you probably noticed that `*.bw` files aren't plain JSON. In fact they are encrypted (with a simple algorithm hopefully).
 
