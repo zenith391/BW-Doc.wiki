@@ -30,6 +30,7 @@ or
 ```
 
 ## Tile Row
+Represents a script line. The second tile of the first row is always the `Block.Create`.
 ```js
 [
 	// Just contains Tiles, see above
@@ -37,6 +38,7 @@ or
 ```
 
 ## World
+Each `tile-rows` represents a full block.
 ```js
 {
   "blocks": [
