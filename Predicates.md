@@ -22,13 +22,14 @@ Arguments are `x`, `y` and `z`
 ### Block.TextureTo
 Takes in argument `Texture name` and `Normal`.
 Normal is Vector3 which might contain normal data. Usually set to [0,0,0].
-It might also have a third optional argument named `Submesh index`, we currently don't know its use.
+It might also have a third optional argument named `Submesh index`, it is used to both init
+block's texture, and to set a new one.
 
 ### Block.PaintTo
 Take one argument, named `Paint name`, it is a name and not an identifier.
 It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
 It might have a second optional argument, like `Block.TextureTo`, named `Submesh index`, it is used to both init
-block's texture, and to set a new one.
+block's color, and to set a new one.
 
 ### Block.Group
 Undocumented
