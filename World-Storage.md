@@ -30,7 +30,7 @@ or
 ```
 
 ## Tile Row
-Represents a script line. The second tile of the first row is always the `Block.Create`.
+Represents a script line. The first row is always for initialization (Block.Create, ScaleTo, MoveTo, etc.)
 ```js
 [
 	// Just contains Tiles, see above
