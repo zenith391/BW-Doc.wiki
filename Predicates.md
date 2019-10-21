@@ -9,12 +9,15 @@ This takes as first and only argument a block type (which includes Cube, Cylinde
 
 ### Block.MoveTo
 Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
+Arguments are `x`, `y` and `z`
 
 ### Block.RotateTo
 Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
+Arguments are `x`, `y` and `z`
 
 ### Block.ScaleTo
 Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
+Arguments are `x`, `y` and `z`
 
 ### Block.TextureTo
 Takes in argument `Texture name` and `Normal`.
