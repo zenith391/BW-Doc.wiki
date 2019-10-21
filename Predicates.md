@@ -115,6 +115,7 @@ Mostly known as "Shut Off" (for all the model)
 
 ### Meta.Stop
 Undocumented
+*Suggestion*: Do not execute the current line of script next time.
 
 ### Meta.LockInput
 Undocumented
