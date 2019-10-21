@@ -8,13 +8,13 @@ And this is the list of known predicates. They are numerous and count for a lot.
 This takes as first and only argument a block type (which includes Cube, Cylinder, ...)
 
 ### Block.MoveTo
-Unacessible from user. Probably used to init transforms.
+Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
 
 ### Block.RotateTo
-Unacessible from user. Probably used to init transforms.
+Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
 
 ### Block.ScaleTo
-Unacessible from user. Probably used to init transforms.
+Unacessible from user. Used to init transforms. (because Block.Create takes only one argument)
 
 ### Block.TextureTo
 Takes in argument `Texture name` and `Normal`.
