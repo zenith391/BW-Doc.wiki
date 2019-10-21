@@ -27,7 +27,8 @@ It might also have a third optional argument named `Submesh index`, we currently
 ### Block.PaintTo
 Take one argument, named `Paint name`, it is a name and not an identifier.
 It can be any of the color Blocksworld support, like Beige, Black, Red, etc.
-It might have a second optional argument, like `Block.TextureTo`, named `Submesh index`, currently its use is unknown.
+It might have a second optional argument, like `Block.TextureTo`, named `Submesh index`, it is used to both init
+block's texture, and to set a new one.
 
 ### Block.Group
 Undocumented
