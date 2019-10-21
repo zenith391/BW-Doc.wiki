@@ -39,7 +39,22 @@ or
 ## World
 ```js
 {
-	"tile-rows": [] // see above
+  "blocks": [
+    {"tile-rows": []}, ... // see above
+  ],
+  "connections": [ // unknown use
+    []
+  ],
+  "connectionTypes": [ // unknown use
+    []
+  ],
+  "frozen-in-terrain":[...] // unknown use
+  "camera": {
+    "rotation": {"x":0.5,"y":0.5,"z":0.5,"w":0.5}, // this is a Vector4
+    "position": {"x":0.5,"y":0.5,"z":0.5}, // Vector3
+    "playDistance": 15, // unknown use
+    "playAngle": 90 // unknown use
+  }
 }
 ```
 `tile-rows` may also be named `r`.
@@ -47,26 +62,10 @@ or
 ## Example World
 ```js
 {
+  "blocks":[
   "tile-rows": [
     [
-      {
-        "gaf": {
-          "predicate": "Block.Create",
-          "args": ["Cube"]
-        }
-      },
-      {
-        "gaf": {
-          "predicate": "Block.Create",
-          "args": ["Cylinder"]
-        }
-      },
-      {
-        "gaf": {
-          "predicate": "Block.Create",
-          "args": ["Cube"]
-        }
-      }
+      ...
     ]
   ]
 }
