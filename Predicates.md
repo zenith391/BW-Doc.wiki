@@ -37,6 +37,9 @@ Undocumented
 
 ### Block.SetFog
 Only information known about it is that it takes 2 integers and one `Paint name`
+`Paint name` is now known to be the color of the fog.
+*Suggestion*: The first interger is the near variable of the fog. And the second one is the far variable.
+This set at which distance the fog appear and at what distance it disappear.
 
 ### Block.PaintSkyTo
 Undocumented  
