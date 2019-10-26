@@ -19,7 +19,7 @@ The response are in the following JSON format:
 	"play_count": 0,
 	"publication_status": 1, // to document soon
 	"pay_to_play_cost": 0, // The Pay to play cost
-	"source_json_str": "", // unknown use
+	"source_json_str": "", // unencrypted json (see World Storage)
 	"title": "Amazing World!",
 	"id": 12345,
 	"created_at": "2019-01-01T00:00:00", // UTC date
@@ -42,7 +42,17 @@ It can contain search information as GET parameters, including (those are all op
 - `search`
 - `page`: From 1 to 200. Default is 1
 - `category_id`
-- `minimum_star_rating`. Unknown defualt, maybe 3, to be confirmed
+- `minimum_star_rating`. Unknown default, maybe 3, to be confirmed
 
 ### Response
-It returns a `worlds` array that contains the World Information (see above) for each Hall of Fame world.
+It returns a `worlds` array that contains the World Information (see above) for each world selected by the query,
+it doesn't contain `source_json_str` for obvious bandwidth issues.
+
+## Download World
+
+### Request
+The request is just a GET to `https://blocksworld-api.lindenlab.com/api/v1/worlds/{WORLDID}` where `{WORLDID}`
+is the `id` as seen in the JSON.
+
+### Response
+It return a `world` object that contain the World information (see above) for the world, inlike during a world listing, this includes the `source_json_str` which allow to download the world, unencrypted.
