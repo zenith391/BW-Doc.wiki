@@ -1,0 +1,1 @@
+Blocksworld don't have its own account system. So it logs directly with Steam API or Game Center (on iOS), that's also part of the reason of why it wasn't an android, as it would need a third sync system. (on top of the already existing iOS <-> Steam sync)
