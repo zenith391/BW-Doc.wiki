@@ -1,0 +1,2 @@
+Remote configuration is a configuration on their API that Linden uses to change some values without updating the game.
+The values are about redemption, low effort [GAF](https://github.com/zenith391/BWTools/wiki/World-Storage#gaf) count, and world/model publication cooldown.
