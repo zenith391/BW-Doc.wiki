@@ -55,4 +55,4 @@ The request is just a GET to `https://blocksworld-api.lindenlab.com/api/v1/world
 is the `id` as seen in the JSON.
 
 ### Response
-It return a `world` object that contain the World information (see above) for the world, inlike during a world listing, this includes the `source_json_str` which allow to download the world, unencrypted.
+It return a `world` object that contain the World information (see above) for the world, unlike during a world listing, this includes the `source_json_str` which allow to download the world, unencrypted.
