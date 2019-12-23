@@ -1,4 +1,4 @@
-Blocksworld don't have its own account system. So it logs directly with Steam API or Game Center (on iOS), that's also part of the reason of why it wasn't an android, as it would need a third sync system. (on top of the already existing iOS <-> Steam sync).
+Blocksworld doesn't have its own account system. So it logs directly with Steam API on PC and Game Center on iOS, that's also part of the reason of why it wasn't on Android, as it would need a third sync system. (on top of the already existing iOS <-> Steam sync).
 
 ## Converting Ticket
 Before sending anything to the API, blockworld get a auth session ticket from the Steamworks API with a maximum length of 1024. From the ticket directly returned by Steam, it converts each byte returned by it to an hexadecimal string. Then from the result it removes any "-". Now the ticket is ready.
