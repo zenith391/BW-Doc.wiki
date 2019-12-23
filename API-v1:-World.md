@@ -17,7 +17,7 @@ The response are in the following JSON format:
 	"has_win_condition": false,
 	"likes_count": 0,
 	"play_count": 0,
-	"publication_status": 1, // to document soon
+	"publication_status": 1, // The status of publication, 5 is unpublished, 1 is published, other are deleted or in moderation
 	"pay_to_play_cost": 0, // The Pay to play cost
 	"source_json_str": "", // unencrypted json (see World Storage)
 	"title": "Amazing World!",
