@@ -1,7 +1,7 @@
 Remote configuration is a configuration on their API that Linden uses to change some values without updating the game.
 The values are about redemption, low effort [GAF](https://github.com/zenith391/BWTools/wiki/World-Storage#gaf) count, and world/model publication cooldown.
 
-Here's the current one provided by linden labs api as of 12/23/19:
+Here's the current one provided by the official API as of 12/23/19:
 ```json
 {
   "publication_cooldowns": "True",
