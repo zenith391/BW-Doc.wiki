@@ -19,15 +19,15 @@ The response are in the following JSON format:
 	"play_count": 0,
 	"publication_status": 1, // The status of publication, 5 is unpublished, 1 is published, other are deleted or in moderation
 	"pay_to_play_cost": 0, // The Pay to play cost
-	"source_json_str": "", // unencrypted json (see World Storage)
+	"source_json_str": "...", // unencrypted world (see World Storage)
 	"title": "Amazing World!",
 	"id": 12345,
 	"created_at": "2019-01-01T00:00:00", // UTC date
 	"first_published_at": "2019-01-01T00:00:00",
 	"updated_at": "2019-01-01T00:00:00",
 	"image_urls_for_sizes": { // Thumbnail URLs for following sizes
-		"1024x768": "",
-		"512x384": ""
+		"1024x768": "...",
+		"512x384": "..."
 		// this can contains other size including: 440x440 and 220x220
 	}
 }
