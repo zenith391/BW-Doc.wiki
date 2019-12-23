@@ -125,9 +125,11 @@ Undocumented
 
 ### Meta.HideTileRow
 Undocumented
+*Suggestion*: Hides the next [tile row](https://github.com/zenith391/BWTools/wiki/World-Storage#tile-row)
 
 ### Meta.HideNextTile
 Undocumented
+*Suggestion*: Hides the next [tile](https://github.com/zenith391/BWTools/wiki/World-Storage#tile)
 
 ### Meta.TileRowHint
 Undocumented
@@ -167,20 +169,22 @@ Undocumented
 Undocumented
 
 ## Gauge UI Predicates
+Gauge UI is a non-production ready block that isn't available normally, however in *Second Server* it is available, to everyone, permitting tests.
 
 ### GaugeUI.Fraction
 Undocumented
 
 ### GaugeUI.Increment
-Undocumented
+Increments the counter by 1. Both `Increment` and `Decrement` in game.
 
 ### GaugeUI.EqualsMax
-Undocumented
+Sets the value to the maximum value.
 
 ### GaugeUI.ValueCondition
 Undocumented
 
 ## Object Counter UI Predicates
+Object Counter UI is a non-production ready block that isn't available normally, however in *Second Server* it is available, to everyone, permitting tests.
 
 ### ObjectCounterUI.Decrement
 Undocumented
@@ -254,5 +258,5 @@ Undocumented
 
 ### Motor.Step
 Motor Step Left/Right. The only argument is a number.
-If the number is positive, then it will step by this degrees to the right.
+If the number is positive, then it will step by `number` degrees to the right.
 If the number is negative, it will step by it to the left.
