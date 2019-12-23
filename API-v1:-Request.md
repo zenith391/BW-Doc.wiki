@@ -12,6 +12,6 @@ And content type is set to `application/json`
 
 ## Headers
 HTTP requests contains specific headers to carry information. These includes:
-- `BW-App-Version`: The version of blocksworld as in `BWEnvConfig.BLOCKSWORLD_VERSION`
+- `BW-App-Version`: The version of blocksworld as in `BWEnvConfig.BLOCKSWORLD_VERSION`, currently `1.47.0`
 - `BW-Auth-Token`: The authentification token
 - `BW-Client-Type`: `Windows` on PC. Currently unknown for iOS, probably `iOS`.
