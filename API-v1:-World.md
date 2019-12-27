@@ -38,7 +38,7 @@ The response are in the following JSON format:
 ### Request
 The request is just a GET to `https://blocksworld-api.lindenlab.com/api/v1/worlds`.
 It can contain search information as GET parameters, including (those are all optional):
-- `kind`: Either recent, most_popular, arcade, curated or unmoderated. Default is recent
+- `kind`: Either recent, most_popular (Hall of Fame), arcade, featured (Popular/Featured), curated or unmoderated. Default is recent
 - `search`
 - `page`: From 1 to 200. Default is 1
 - `category_id`
