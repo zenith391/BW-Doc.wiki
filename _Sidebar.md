@@ -8,3 +8,5 @@
   * Steam Only
     * [Steam Login](https://github.com/zenith391/BWTools/wiki/Steam-Login)
     * [Steam Remote Configuration](https://github.com/zenith391/BWTools/wiki/Steam-Remote-Configuration)
+* Exdilin API
+  * [Start an Exdilin mod](https://github.com/zenith391/BWTools/wiki/Start-an-Exdilin-mod)
