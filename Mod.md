@@ -4,7 +4,10 @@ It has 1 static method: `GetById(string)` it returns the Mod instance from the s
 
 Fields:
 
-`static ExecutionMod`: the mod currently being executed (not accurate, only for inits), mostly used internally and not recommended for use.
+`static Mod ExecutionMod`: the mod currently being executed (not accurate, only for inits), mostly used internally and not recommended for use.  
+`abstract string Name`: Name of the mod
+`abstract Exdilin.Version Version`: Version of the mod
+`abstract string Id`: ID of the mod
 
 Methods:
 
