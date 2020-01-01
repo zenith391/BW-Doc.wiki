@@ -10,5 +10,6 @@
     * [Steam Remote Configuration](https://github.com/zenith391/BWTools/wiki/Steam-Remote-Configuration)
 * Exdilin API
   * [Start an Exdilin mod](https://github.com/zenith391/BWTools/wiki/Start-an-Exdilin-mod)
+  * [Adding a custom block](https://github.com/zenith391/BWTools/wiki/Adding-a-custom-block)
   * API Reference
     * [Mod](https://github.com/zenith391/BWTools/wiki/Mod)
