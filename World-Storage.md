@@ -62,21 +62,9 @@ Each `tile-rows` represents a full block.
   }
 }
 ```
-`tile-rows` may also be named `r`.
+`tile-rows` may also be named `r` on older versions.
 
-## Example World
-```js
-{
-  "blocks":[
-  "tile-rows": [
-    [
-      ...
-    ]
-  ]
-}
-```
-
-**Information**: The first block is ALWAYS the sky. The second (and some more) is usually related to the terrain.
+**Information**: The first block is ALWAYS the sky. The second (and a few more) is usually related to the terrain.
 ## World Encryption
 The problem is that you probably noticed that `*.bw` files aren't plain JSON. In fact they are encrypted (with a simple algorithm hopefully).
 
