@@ -11,5 +11,6 @@
 * Exdilin API
   * [Start an Exdilin mod](https://github.com/zenith391/BWTools/wiki/Start-an-Exdilin-mod)
   * [Adding a custom block](https://github.com/zenith391/BWTools/wiki/Adding-a-custom-block)
+  * [API Capabilities](https://github.com/zenith391/BWTools/wiki/API-Capabilities)
   * API Reference
     * [Mod](https://github.com/zenith391/BWTools/wiki/Mod)
