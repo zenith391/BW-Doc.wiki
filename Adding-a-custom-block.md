@@ -15,7 +15,7 @@ The first argument is the id, in 0.3.0 and below, set it to some high random ID,
 The second argument is the name of the item, set it to the name of your block.  
 The third argument is the label, leave it to a blank string (`""`).  
 The fourth argument is the title, it is the same as the second argument.  
-The fifth argument is the predicate, in the case of a block, it is always `"Block.Create"`  
+The fifth argument is the [predicate](https://github.com/zenith391/BWTools/wiki/Predicates), in the case of a block, it is always `"Block.Create"`  
 The sixth argument are default arguments, in the case of a block, it is always the name of the block (so same as second and fourth argument)  
 The seventh argument is the icon path of the item. (tip: the cube is `Yellow/Cube`)  
 The eighth argument is the background color of the icon.  
