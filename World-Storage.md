@@ -1,5 +1,8 @@
 ## GAF
 
+GAFs are a combination of a predicate and it's argument. This is the way you would store, for example,
+`Block.Create "Cube"`
+
 ```js
 {
 	"predicate": "", // documented in Predicates
@@ -7,7 +10,7 @@
 }
 ```
 
-or
+or in older versions
 
 ```js
 {
