@@ -11,6 +11,8 @@ Modifier and Type | Field and Description
 `public abstract Exdilin.Version` | **Version**<br/> Version of the mod
 `public abstract string` | **Id**<br/> ID of the mod
 `public List<Dependency>` (>0.4.0) | **Dependencies**<br/> List of mod dependencies, should be set in mod constructor.
+`public string` | **Directory**<br/> Set automatically by the mod loader to the parent directory of the assembly file.
+`public bool` | **IsImportant**<br/> Set to `true` in constructor to mark the whole as breaking changes maker in worlds.
 
 ## *Methods*
 Modifier and Type | Method and Description
