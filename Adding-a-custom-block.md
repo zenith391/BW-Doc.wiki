@@ -21,9 +21,8 @@ The seventh argument is the icon path of the item. (tip: the cube is `Yellow/Cub
 The eighth argument is the background color of the icon.  
 And finally the ninth argument is the rarity level defined by a `RarityLevelEnum`.  
 
-
 ## The block
-[`BlockEntry`](https://github.com/zenith391/BWTools/wiki/BlockEntry) is what describes how a block should be constructed.
+[`BlockEntry`](https://github.com/zenith391/BWTools/wiki/BlockEntry)`test` is what describes how a block should be constructed.
 
 It contains the `id`, which should be the same as used for the item, it contains a `modelName` that must be set to some model name (Cube's is `"Cube"`) and `blockType` which is a `System.Type` of the class to instantiate when the block is added in the world.
 
@@ -33,4 +32,19 @@ BlockEntry blockEntry = new BlockEntry();
 blockEntry.id = "Spawner";
 blockEntry.modelName = "Anim Character Avatar";
 blockEntry.blockType = typeof(BlockSpawner);
+```
+
+## Registering
+Now you have your item and block, you must register them using the `BlockItemsRegistry` class.  
+This class have simple two methods: `AddBlock` for `BlockEntry` and `AddBlockItem` for `BlockItemEntry`.  
+Now one important information is that those must be registered in the `PreInit()` method of the Mod.
+
+Example:
+```csharp
+public override void PreInit() {
+  // ... block item entry ...
+  // ... block entry ...
+  BlockItemsRegistry.AddBlock(blockEntry);
+  BlockItemsRegistry.AddBlockItem(blockItemEntry);
+}
 ```
