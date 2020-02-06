@@ -26,7 +26,7 @@ And finally the ninth argument is the rarity level defined by a `RarityLevelEnum
 
 It contains the `id`, which should be the same as used for the item, it contains a `modelName` that must be set to some model name (Cube's is `"Cube"`) and `blockType` which is a `System.Type` of the class to instantiate when the block is added in the world.
 
-Ex:
+Example:
 ```csharp
 BlockEntry blockEntry = new BlockEntry();
 blockEntry.id = "Spawner";
