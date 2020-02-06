@@ -2,7 +2,6 @@
 public abstract class Mod
 ```
 ***
-It has 1 static method: `GetById(string)` it returns the Mod instance from the supplied id, if not found returns null.
 
 ## *Fields*
 Modifier and Type | Field and Description
@@ -16,6 +15,7 @@ Modifier and Type | Field and Description
 ## *Methods*
 Modifier and Type | Method and Description
 ----------------- | ----------------------
+`public static Mod` | **GetById(string id)**<br/> Returns the Mod instance having the same id as supplied, if it didn't found any it returns `null`.
 `public virtual void` | **PreInit()**<br/> Called just after all the mods have been loaded from the assembly.  
 `public virtual void` | **Init()**<br/>Called when all registers have been called and when Blocksworld succesfully started.  
 `public virtual void` | **Register(RegisterType type)**<br/> Called when the mod is asked by registries what it needs. For example with `RegisterType.SETTINGS` as argument, the mod should use the `SettingsRegistry`. This is the preferred way for registering as the corresponding `RegisterType` is usually used before the registry freezes (until a reload happens).  
