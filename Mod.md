@@ -6,7 +6,7 @@ public abstract class Mod
 ## *Fields*
 Modifier and Type | Field and Description
 ----------------- | ---------------------
-`public static Mod` | **ExecutionMod**<br/> the mod currently being executed (not accurate, only for inits), mostly used internally and not recommended for use.
+`public static Mod` | **ExecutionMod**<br/> the mod currently being executed (not accurate, only valid in pre-init, init and register methods), mostly used internally and not recommended for use.
 `public abstract string` | **Name**<br/> Name of the mod
 `public abstract Exdilin.Version` | **Version**<br/> Version of the mod
 `public abstract string` | **Id**<br/> ID of the mod
