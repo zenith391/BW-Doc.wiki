@@ -14,3 +14,4 @@
   * [API Capabilities](https://github.com/zenith391/BWTools/wiki/API-Capabilities)
   * API Reference
     * [Mod](https://github.com/zenith391/BWTools/wiki/Mod)
+    * [BlockEntry](https://github.com/zenith391/BWTools/wiki/BlockEntry)
