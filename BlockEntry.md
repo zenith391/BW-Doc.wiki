@@ -1,5 +1,5 @@
 ```csharp
-public class Mod
+public class BlockEntry
 ```
 Namespace: `Exdilin`
 ***
