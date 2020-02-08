@@ -1,6 +1,7 @@
 ```csharp
 public abstract class Mod
 ```
+Namespace: `Exdilin`
 ***
 
 ## *Fields*
