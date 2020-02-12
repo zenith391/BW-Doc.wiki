@@ -1,5 +1,4 @@
 # World API
-
 ## World Metadata
 Each world is in JSON as the following:
 
@@ -34,7 +33,7 @@ World metadata is in the following JSON format:
 }
 ```
 
-## World List
+## List Worlds
 
 ### Request
 The request is just a GET to `https://blocksworld-api.lindenlab.com/api/v1/worlds`.
