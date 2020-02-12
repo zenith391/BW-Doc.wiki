@@ -4,7 +4,7 @@
   * [Predicates](https://github.com/zenith391/BWTools/wiki/Predicates)
 * Online API
   * [Request](https://github.com/zenith391/BWTools/wiki/API-v1:-Request)
-  * [World](https://github.com/zenith391/BWTools/wiki/API-v1:-World)
+  * [World](https://github.com/zenith391/BWTools/wiki/API-v1:-Worlds)
   * Steam Only
     * [Steam Login](https://github.com/zenith391/BWTools/wiki/Steam-Login)
     * [Steam Remote Configuration](https://github.com/zenith391/BWTools/wiki/Steam-Remote-Configuration)
