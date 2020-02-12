@@ -7,7 +7,6 @@ Acts as flag for user status.
 
 Value |                Description
 ----- | ------------------------------------------
-0     | None
 1     | Premium
 2     | On steam
 4     | Early access (true if you're on steam)
