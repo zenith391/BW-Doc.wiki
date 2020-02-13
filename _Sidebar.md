@@ -5,6 +5,7 @@
 * Online API
   * [Request](https://github.com/zenith391/BWTools/wiki/API-v1:-Request)
   * [World](https://github.com/zenith391/BWTools/wiki/API-v1:-Worlds)
+  * [Users](https://github.com/zenith391/BWTools/wiki/API-v1:-Users)
   * Steam Only
     * [Steam Login](https://github.com/zenith391/BWTools/wiki/Steam-Login)
     * [Steam Remote Configuration](https://github.com/zenith391/BWTools/wiki/Steam-Remote-Configuration)
