@@ -10,8 +10,9 @@ to know more than what we need to know about an user. Their JSON format is like 
   "user_id": 0,
   "username": "zenith391",
   "user_status": 6,
+  "user_blocksworld_premium": 6, // equals to user_status, unused by the game.
   "started_following_at": "2020-01-01T00:00:00+00:00", // same date format as for Worlds
-  "relationship": 0 // unused
+  "relationship": 2 // unused, always set to 2 on reference servers
 }
 ```
 
