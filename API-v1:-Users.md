@@ -11,7 +11,7 @@ to know more than what we need to know about an user. Their JSON format is like 
   "username": "zenith391",
   "user_status": 6,
   "started_following_at": "2020-01-01T00:00:00+00:00", // same date format as for Worlds
-  "relationship": "" // unused
+  "relationship": 0 // unused
 }
 ```
 
