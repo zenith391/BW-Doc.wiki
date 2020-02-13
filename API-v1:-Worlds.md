@@ -23,7 +23,7 @@ World metadata is in the following JSON format:
 	"id": 12345,
 	"created_at": "2019-01-01T00:00:00+00:00", // UTC date in YYYY-MM-DD"T"HH:mm:ss+00:00 (so: year, month, the letter "T", hours, minutes and seconds), note that all numbers except year are always 2 digits! (filled with 0 if necessary)
 	"first_published_at": "2019-01-01T00:00:00+00:00",
-	"updated_at": "2029-01-01T00:00:00+00:00",
+	"updated_at": "2020-01-01T00:00:00+00:00",
 	"image_urls_for_sizes": { // Thumbnail URLs for following sizes
 		"1024x768": "...",
 		"512x384": "...",
