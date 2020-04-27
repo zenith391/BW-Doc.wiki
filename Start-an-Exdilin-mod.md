@@ -27,7 +27,7 @@ using Exdilin;
 
 namespace MyMod {
   public class MyMod : Mod {
-    public override string Name => "MyMod";
+    public override string Name => "MyMod"; // unlike Id, you can change it whenever you want, it doesn't need to be persistent
     public override Exdilin.Version Version => new Exdilin.Version(0, 4, 0);
     public override string Id => "mymod"; // you only set the Id once, as it is used for persistent things, it's usually the name but lower-cased and without spaces.
 
