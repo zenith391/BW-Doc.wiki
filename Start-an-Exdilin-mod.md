@@ -23,6 +23,8 @@ The `Mod` class is the base class of all mods, it defines 3 abstract fields: `Na
 Now create a class that inherits `Mod`
 like so
 ```csharp
+using Exdilin;
+
 namespace MyMod {
   public class MyMod : Mod {
     public override string Name => "MyMod";
