@@ -1,5 +1,5 @@
 ## Prerequisites
-Creating an Exdilin mod isn't complex **IF YOU KNOW C#**. If you don't know C# you must for learn it, we're quarantined, it's the perfect time to do so.
+Creating an Exdilin mod isn't complex **IF YOU KNOW C#**. If you don't know C# you must first learn it, we're quarantined, it's the perfect time to do so.
 
 ## On IDE
 ### Create Solution
