@@ -1,3 +1,6 @@
+## Prerequisites
+Creating an Exdilin mod isn't complex **IF YOU KNOW C#**. If you don't know C# you must for learn it, we're quarantined, it's the perfect time to do so.
+
 ## On IDE
 ### Create Solution
 The solution should be as a .NET Library, and the project **MUST** be for `.NET Framework 4.7`. If you know well the IDE, setting those won't be hard.
