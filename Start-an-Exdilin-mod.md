@@ -7,7 +7,7 @@ The solution should be as a .NET Library, and the project **MUST** be for `.NET 
 
 ## Dependencies
 You might have noticed `UnityEngine` is missing, this is because you need to setup the dependencies.  
-For that, first open the Blocksworld directory (using Steam, select Blocksworld, click Properties, click Local Files, click Explore), and then in your IDE open your dependencies view (References on Mono IDE).
+For that, first open the Blocksworld directory (using Steam, select Blocksworld, click Properties, click Local Files, click Explore), and then in your IDE open your dependencies view (called "References" on Mono IDE).
 
 Now in .NET Assemblies (or whatever your IDE calls it) add `0Harmony.dll`, `Assembly-CSharp.dll`, `UnityEngine.dll`, `UnityEngine.UI.dll`, `TextMeshPro-5.5-1.0.56-Runtime.dll` from `Blocksworld_Data/Managed` (the directory where you installed Exdilin)
 
