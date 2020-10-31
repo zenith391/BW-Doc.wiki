@@ -31,6 +31,7 @@ Value |                Description
 128   | Tier 3 membership
 256   | iOS (iPad)
 512   | iOS (iPhone)
+1024  | **Unofficial:** Using account (only on BW2!)
 
 Both iOS flags are enabled if the account is an iOS, effectively making no use to having two separate flags for it.
 
