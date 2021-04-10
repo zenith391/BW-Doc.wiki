@@ -9,6 +9,10 @@
   * Steam Only
     * [Steam Login](https://github.com/zenith391/BWTools/wiki/Steam-Login)
     * [Steam Remote Configuration](https://github.com/zenith391/BWTools/wiki/Steam-Remote-Configuration)
+  * iOS Only
+    * iOS Login
+    * [Prize Wheel](https://github.com/zenith391/BW-Doc/wiki/Prize-Wheel)
+    * Daily Rewards
 * Exdilin API
   * [Start an Exdilin mod](https://github.com/zenith391/BWTools/wiki/Start-an-Exdilin-mod)
   * [Adding a custom block](https://github.com/zenith391/BWTools/wiki/Adding-a-custom-block)
