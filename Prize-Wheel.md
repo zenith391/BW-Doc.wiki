@@ -8,3 +8,12 @@ Extracted from Blocksworld iOS Objective-C code (`BWPrizeWheelDataManager`)
 The request to get the prize wheel is a GET `https://blocksworld-api.lindenlab.com/api/v1/spinner/configuration`.
 
 ### Response
+```js
+{
+    "updated_at": "?" // probably a date/timestamp
+    "slot_contents": {
+        // ...
+    }
+}
+```
+A slot content is in Block Inventory format.
