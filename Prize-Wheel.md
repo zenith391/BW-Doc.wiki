@@ -8,6 +8,14 @@ Extracted from Blocksworld iOS Objective-C code (`BWPrizeWheelDataManager`)
 The request to get the prize wheel is a GET `https://blocksworld-api.lindenlab.com/api/v1/spinner/configuration`.
 
 ### Response
+```js
+{
+  "1": { ... }, // Prize Wheel
+  "2": { ... }  // Lucky Prize Wheel
+}
+```
+**Prize Wheel**
+
 There must always be 10 items in `slot_contents`.
 ```js
 {
@@ -27,7 +35,7 @@ There must always be 10 items in `slot_contents`.
 }
 ```
 
-Slot content:
+**Slot content**
 ```js
 {
   "game_blocks": "", // block inventory,
