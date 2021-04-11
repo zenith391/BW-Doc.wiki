@@ -7,12 +7,28 @@ Social User are a simplified User representation, made for bandwith saving and f
 to know more than what we need to know about an user. Their JSON format is like this:
 ```js
 {
-  "user_id": 0,
+  "user_id": 1,
   "username": "zenith391",
   "user_status": 6,
   "user_blocksworld_premium": 6, // equals to user_status, unused by the game.
   "started_following_at": "2020-01-01T00:00:00+00:00", // same date format as for Worlds
-  "relationship": 2 // unused, always set to 2 on reference servers
+  "relationship": 2 // only used on iOS, 2 = follow-to-follow
+}
+```
+
+## All User Data
+```js
+{
+  "id": 1,
+  "uesrname": "zenith391",
+  "user_status": 6,
+  "user_blocksworld_premium": 6,
+  "game_gems": 5, // the number of gems
+  "coins": 1000, // the number of coins,
+  "spinner1_unlocked": true,
+  "spinner2_unlocked": false,
+  "agreed_to_tos": true, // agreed to General ToS
+  "agreed_to_u2u_tos": true, // agreed to U2U (models) ToS
 }
 ```
 
