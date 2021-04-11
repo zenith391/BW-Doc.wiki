@@ -17,4 +17,18 @@ NOTE: this is not valid yet
     }
 }
 ```
+
+where slot content is
+```js
+{
+  "game_blocks": "", // block inventory
+  "win_message": []
+}
+```
+
 A slot content is in Block Inventory format.
+
+## Get Daily Prize
+
+### Request
+POST `https://blocksworld-api.lindenlab.com/api/v1/`
